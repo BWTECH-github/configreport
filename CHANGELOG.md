@@ -4,6 +4,11 @@ All notable changes to this app will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
+## [1.0.2] - 2026-11-27
+
+### Behoben
+- Verwaltung: Überschrift und Knopf der Karte zum Konfigurationsbericht erscheinen in der deutschen Oberfläche deutsch („Konfigurationsbericht erstellen“, „Konfigurationsbericht von owncloud.online herunterladen“). Die App hatte keinen Sprachkatalog.
+
 ## [1.0.1] - 2026-11-04
 
 ### Geändert
