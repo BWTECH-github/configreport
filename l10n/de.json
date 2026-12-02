@@ -1,0 +1,5 @@
+{ "translations": {
+    "Generate Config Report" : "Konfigurationsbericht erstellen",
+    "Download owncloud.online config report" : "Konfigurationsbericht von owncloud.online herunterladen"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
